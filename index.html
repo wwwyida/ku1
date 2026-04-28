@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>干什么呢</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👀 干什么呢</h1>
+            <p class="subtitle">看看朋友们都在忙什么</p>
+        </header>
+
+        <div class="user-panel">
+            <div class="user-card self-card">
+                <div class="avatar">
+                    <span class="avatar-icon">👤</span>
+                </div>
+                <div class="user-info">
+                    <div class="username-row">
+                        <input 
+                            type="text" 
+                            id="selfUsername" 
+                            class="username-input"
+                            placeholder="输入用户名"
+                        >
+                    </div>
+                    <div class="status-row">
+                        <input 
+                            type="text" 
+                            id="selfStatus" 
+                            class="status-input"
+                            placeholder="你在干什么呢？"
+                            maxlength="50"
+                        >
+                        <span class="char-count" id="charCount">0/50</span>
+                    </div>
+                    <button id="saveBtn" class="save-btn">保存</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="online-section">
+            <h2>
+                <span class="online-dot"></span>
+                在线好友
+                <span class="count-badge" id="onlineCount">0</span>
+            </h2>
+            <div class="users-list" id="usersList">
+                <div class="empty-state">
+                    <span class="empty-icon">🌍</span>
+                    <p>还没有其他用户</p>
+                    <p class="empty-hint">保存你的状态后，其他人就能看到你啦</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <h2>📜 历史记录</h2>
+            <div class="history-list" id="historyList">
+                <div class="empty-state">
+                    <span class="empty-icon">📝</span>
+                    <p>暂无历史记录</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
